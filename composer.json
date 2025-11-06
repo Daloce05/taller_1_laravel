@@ -1,0 +1,38 @@
+{
+    "name": "taller-php/avanzado",
+    "description": "Taller PHP Avanzado - Sistema Web de Gestión Empresarial con Librerías Externas",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Taller PHP Avanzado",
+            "email": "taller@phpavanzado.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "dompdf/dompdf": "^3.1",
+        "intervention/image": "^3.11",
+        "symfony/mailer": "^7.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "TallerPHP\\Empleados\\": "src/Empleados/",
+            "TallerPHP\\Ventas\\": "src/Ventas/",
+            "TallerPHP\\Common\\": "src/Common/",
+            "TallerPHP\\MVC\\": "src/MVC/",
+            "TallerPHP\\Matematicas\\": "src/Matematicas/",
+            "TallerPHP\\Servicios\\": "src/Servicios/"
+        }
+    },
+    "scripts": {
+        "start": "php -S localhost:8000 -t public/",
+        "autoload": "composer dump-autoload"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
